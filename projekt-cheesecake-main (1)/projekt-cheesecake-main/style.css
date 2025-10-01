@@ -1,0 +1,98 @@
+html { box-sizing: border-box; }
+*, ::before, ::after { box-sizing: inherit; }
+
+
+body{
+    background-color: #545e75;
+    font-family: "Baloo Bhaijaan 2", sans-serif;
+}
+
+.karta {
+    width: 350px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 12px;
+    padding: 6px; 
+    box-shadow: 1px 3px 12px rgba (0 0 0 0.15);
+}
+
+.obrazek {
+    width: 100%;
+    margin-bottom: 0;
+    display: block;
+    border-radius: 6px 6px 0px 0px;
+}
+
+h1{
+    background-color: #8ac926;
+    font-size: 24px;
+    padding: 16px 20px;
+    line-height: 1;
+    margin: 0px;
+    color: white;
+}
+
+.odst1 {
+    font-size: 18px;
+    margin-top: 0px;
+    margin: 0px;
+
+}
+
+.odst2 {
+    font-size: 18px;
+    margin: 0px;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 20px 0px 8px 0px;
+    color: #8ac926;
+}
+
+.popis {
+    padding: 20px;
+}
+
+.tlacitka {
+    background-color: #8ac926;
+    font-weight: bold;
+    padding: 12px 0;
+    width: 100%;
+    text-align: center;
+}
+
+.tlacitka li {
+    display: inline-block;
+}
+
+.tlacitka a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+   }
+
+.t1 {
+    border-radius: 0 0 0 6px;
+}
+
+.t2 {
+    border-radius: 0 0 6px 0;
+}
+
+a:hover {
+    background-color: #7cb422
+}
+
+
+
+/*
+Barvy:
+#545e75 - pozadí stránky
+#8ac926 - zelená pro titulek, podnadpis a tlačítka
+#7cb422 - tmavší zelená pro tlačítka při najetí myší
+
+Písmo:
+Baloo Bhaijaan 2
+https://fonts.google.com/specimen/Baloo+Bhaijaan+2?lang=cs_Latn
+*/
